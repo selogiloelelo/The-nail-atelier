@@ -1,0 +1,1062 @@
+
+/* =====================================
+   THE NAIL ATELIER
+   MAIN STYLESHEET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fffaf8;
+    color: #3d3032;
+    line-height: 1.7;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+}
+
+:root {
+    --cream: #fffaf8;
+    --pink: #e8c5c7;
+    --dark-pink: #a96f78;
+    --rose: #c18c92;
+    --dark: #3d3032;
+    --light-pink: #f8ebea;
+    --white: #ffffff;
+    --serif: 'Playfair Display', serif;
+}
+
+/* GLOBAL */
+
+.section-padding {
+    padding: 100px 9%;
+}
+
+.eyebrow {
+    color: var(--dark-pink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+h1, h2, h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+h2 span,
+h1 span {
+    color: var(--dark-pink);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading > p:last-child {
+    margin-top: 12px;
+    color: #827578;
+}
+
+/* NAVIGATION */
+
+.header {
+    width: 100%;
+    height: 85px;
+    padding: 0 9%;
+    background: rgba(255, 250, 248, 0.97);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(61, 48, 50, 0.05);
+}
+
+.logo {
+    font-family: var(--serif);
+    font-size: 25px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--dark-pink);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--dark-pink);
+}
+
+.nav-links .nav-book {
+    background: var(--dark-pink);
+    color: white;
+    padding: 11px 18px;
+}
+
+.nav-links .nav-book:hover {
+    background: var(--dark);
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: var(--dark);
+    margin: 6px 0;
+    transition: 0.3s;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    padding: 120px 9% 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 5vw, 68px);
+    margin-bottom: 22px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: #786c6e;
+    max-width: 440px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    height: 490px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    height: 100%;
+    object-position: center;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid var(--dark-pink);
+}
+
+.primary-btn {
+    background: var(--dark-pink);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: var(--dark);
+    border-color: var(--dark);
+    transform: translateY(-2px);
+}
+
+.outline-btn {
+    color: var(--dark-pink);
+}
+
+.outline-btn:hover {
+    background: var(--dark-pink);
+    color: white;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    background: var(--light-pink);
+}
+
+.about-image {
+    height: 480px;
+    overflow: hidden;
+}
+
+.about-image img {
+    height: 100%;
+}
+
+.about-content h2 {
+    margin-bottom: 25px;
+}
+
+.about-content p:not(.eyebrow) {
+    color: #786c6e;
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--dark-pink);
+    font-weight: 600;
+    margin-top: 10px;
+    border-bottom: 1px solid var(--dark-pink);
+    padding-bottom: 5px;
+}
+
+/* SERVICES */
+
+.services {
+    background: var(--cream);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.price-card {
+    background: white;
+    padding: 45px 40px;
+    border: 1px solid #f0e2e0;
+    box-shadow: 0 10px 35px rgba(61, 48, 50, 0.04);
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(61, 48, 50, 0.08);
+}
+
+.featured-card {
+    background: #fbf0ef;
+}
+
+.service-icon {
+    font-size: 35px;
+    color: var(--dark-pink);
+    margin-bottom: 15px;
+}
+
+.price-card h3 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.service-description {
+    color: #8b7d80;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #eadedd;
+    font-size: 13px;
+}
+
+.price-item strong {
+    color: var(--dark-pink);
+    white-space: nowrap;
+}
+
+.price-button {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.price-note {
+    text-align: center;
+    color: #918285;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: var(--light-pink);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+    background: #eadedd;
+}
+
+.gallery-item img {
+    height: 100%;
+    transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 50%, rgba(40, 25, 28, 0.65));
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay span {
+    color: white;
+    font-family: var(--serif);
+    font-size: 21px;
+}
+
+/* BOOKING BANNER */
+
+.booking-banner {
+    padding: 90px 20px;
+    background: var(--dark-pink);
+    text-align: center;
+    color: white;
+}
+
+.booking-banner .eyebrow {
+    color: #fce9e9;
+}
+
+.booking-banner h2 {
+    font-size: clamp(35px, 5vw, 52px);
+    margin-bottom: 18px;
+}
+
+.booking-banner > p:not(.eyebrow) {
+    color: #f9e8e8;
+    margin-bottom: 28px;
+}
+
+.light-btn {
+    background: white;
+    color: var(--dark-pink);
+    border-color: white;
+}
+
+.light-btn:hover {
+    background: var(--dark);
+    color: white;
+    border-color: var(--dark);
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--cream);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.contact-detail {
+    margin-bottom: 30px;
+}
+
+.contact-detail h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.contact-detail p {
+    color: #827578;
+    font-size: 13px;
+}
+
+.contact-card {
+    background: var(--light-pink);
+    padding: 40px;
+    align-self: start;
+}
+
+.contact-card h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-card > p {
+    color: #786c6e;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.small-note {
+    font-size: 10px !important;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #35282b;
+    color: white;
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.footer-logo span {
+    color: #d8a5aa;
+}
+
+.footer > p {
+    font-size: 12px;
+    color: #d5c5c7;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    font-size: 12px;
+    color: #e6dadd;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer .copyright {
+    border-top: 1px solid #59484c;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+.footer .credit {
+    color: #d8a5aa;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .section-padding {
+        padding: 80px 6%;
+    }
+
+    .hero {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 75px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 1001;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 0 20px;
+        box-shadow: 0 10px 15px rgba(61, 48, 50, 0.08);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: 0.3s;
+    }
+
+    .nav-links.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav-links a {
+        width: 100%;
+        text-align: center;
+        padding: 13px;
+    }
+
+    .nav-links .nav-book {
+        width: auto;
+        margin-top: 10px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 125px;
+        gap: 35px;
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image {
+        height: 380px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item {
+        height: 300px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .section-padding {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-image {
+        height: 330px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .price-card {
+        padding: 30px 22px;
+    }
+
+    .price-item {
+        font-size: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 230px;
+    }
+
+    .gallery-overlay {
+        opacity: 1;
+        padding: 12px;
+    }
+
+    .gallery-overlay span {
+        font-size: 15px;
+    }
+
+    .contact-card {
+        padding: 28px 22px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+
+
+
+/* =====================================
+   INTERACTIVE NAIL COLOUR STUDIO
+===================================== */
+
+.colour-studio {
+    background: #f4e8e5;
+    overflow: hidden;
+}
+
+.studio-intro {
+    max-width: 650px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.studio-intro h2 {
+    margin-bottom: 15px;
+}
+
+.studio-intro > p:last-child {
+    color: #827578;
+    font-size: 14px;
+}
+
+/* MAIN LAYOUT */
+
+.studio-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    background: #fffaf8;
+    box-shadow: 0 20px 60px rgba(61, 48, 50, 0.07);
+}
+
+/* NAIL PREVIEW */
+
+.studio-preview {
+    background: #ead8d5;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 470px;
+}
+
+.preview-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.live-indicator {
+    color: #9c394c;
+    font-size: 9px;
+}
+
+.nail-display {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;
+    min-height: 280px;
+    padding: 30px 10px;
+}
+
+/* INDIVIDUAL NAILS */
+
+.nail-sample {
+    width: 62px;
+    height: 170px;
+    background: #d9b9a9;
+    border: 1px solid rgba(100, 65, 60, 0.12);
+    border-radius: 50% 50% 22% 22%;
+    transform: rotate(-4deg);
+    position: relative;
+    overflow: hidden;
+    box-shadow:
+        inset 5px 0 8px rgba(255,255,255,0.45),
+        inset -5px 0 8px rgba(100,60,60,0.08),
+        0 12px 20px rgba(80,50,50,0.12);
+    transition: all 0.4s ease;
+}
+
+.nail-two {
+    height: 195px;
+    transform: rotate(-2deg);
+}
+
+.nail-three {
+    height: 215px;
+    transform: rotate(0deg);
+}
+
+.nail-four {
+    height: 195px;
+    transform: rotate(2deg);
+}
+
+.nail-five {
+    height: 165px;
+    transform: rotate(5deg);
+}
+
+/* POLISH */
+
+.nail-polish {
+    position: absolute;
+    inset: 5px;
+    background: #9c394c;
+    border-radius: inherit;
+    box-shadow:
+        inset 4px 0 7px rgba(255,255,255,0.25),
+        inset -4px 0 7px rgba(0,0,0,0.12);
+    transition: background 0.35s ease;
+}
+
+.nail-polish::after {
+    content: "";
+    position: absolute;
+    width: 35%;
+    height: 45%;
+    top: 12%;
+    left: 18%;
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.5),
+        rgba(255,255,255,0)
+    );
+    border-radius: 50%;
+    filter: blur(3px);
+}
+
+/* NAIL SHAPES */
+
+.nail-display.shape-square .nail-sample {
+    border-radius: 12px 12px 5px 5px;
+}
+
+.nail-display.shape-square .nail-polish {
+    border-radius: 8px 8px 3px 3px;
+}
+
+.nail-display.shape-almond .nail-sample {
+    border-radius: 50% 50% 22% 22%;
+}
+
+.nail-display.shape-almond .nail-polish {
+    border-radius: 50% 50% 22% 22%;
+}
+
+.nail-display.shape-coffin .nail-sample {
+    clip-path: polygon(20% 0, 80% 0, 100% 88%, 85% 100%, 15% 100%, 0 88%);
+    border-radius: 0;
+}
+
+.nail-display.shape-coffin .nail-polish {
+    clip-path: polygon(20% 0, 80% 0, 100% 88%, 85% 100%, 15% 100%, 0 88%);
+    border-radius: 0;
+}
+
+.nail-display.shape-oval .nail-sample {
+    border-radius: 50%;
+}
+
+.nail-display.shape-oval .nail-polish {
+    border-radius: 50%;
+}
+
+.preview-caption {
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #786367;
+}
+
+/* STUDIO CONTROLS */
+
+.studio-controls {
+    padding: 40px;
+}
+
+.control-group {
+    margin-bottom: 35px;
+}
+
+.control-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #a96f78;
+    margin-bottom: 18px;
+}
+
+/* COLOUR SWATCHES */
+
+.colour-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.colour-swatch {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 3px solid white;
+    outline: 1px solid transparent;
+    background: var(--swatch);
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.colour-swatch:hover {
+    transform: scale(1.12);
+}
+
+.colour-swatch.active {
+    outline: 1px solid #a96f78;
+    transform: scale(1.08);
+}
+
+.selected-shade {
+    font-size: 11px;
+    color: #827578;
+    margin-top: 17px;
+}
+
+.selected-shade strong {
+    color: #3d3032;
+}
+
+/* SHAPE BUTTONS */
+
+.shape-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.shape-btn {
+    padding: 10px 15px;
+    background: transparent;
+    border: 1px solid #e8d8d6;
+    color: #786c6e;
+    cursor: pointer;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.shape-btn:hover,
+.shape-btn.active {
+    background: #a96f78;
+    border-color: #a96f78;
+    color: white;
+}
+
+/* DESIGN SUMMARY */
+
+.design-summary {
+    padding: 22px;
+    background: #f8eeec;
+    margin-bottom: 25px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eadedd;
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.summary-row strong {
+    color: #a96f78;
+}
+
+.studio-book {
+    width: 100%;
+}
+
+.studio-note {
+    font-size: 10px;
+    color: #918285;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* STUDIO RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .studio-container {
+        grid-template-columns: 1fr;
+    }
+
+    .studio-preview {
+        min-height: 380px;
+    }
+
+    .nail-display {
+        min-height: 240px;
+        gap: 9px;
+    }
+
+    .nail-sample {
+        width: 48px;
+        height: 145px;
+    }
+
+    .nail-two,
+    .nail-four {
+        height: 165px;
+    }
+
+    .nail-three {
+        height: 185px;
+    }
+
+    .nail-five {
+        height: 140px;
+    }
+
+    .studio-controls {
+        padding: 30px 25px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .studio-preview {
+        padding: 22px 12px;
+    }
+
+    .nail-display {
+        gap: 6px;
+    }
+
+    .nail-sample {
+        width: 43px;
+    }
+
+    .studio-controls {
+        padding: 25px 18px;
+    }
+
+    .colour-swatch {
+        width: 33px;
+        height: 33px;
+    }
+}
+

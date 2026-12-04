@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- BASIC SEO -->
+    <title>The Nail Atelier | Luxury Nail Salon & Nail Art</title>
+
+    <meta name="description" content="Discover beautiful manicures, luxurious pedicures, gel nails and creative nail art at The Nail Atelier. Your destination for elegant nail care.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="author" content="The Nail Atelier">
+
+    <!-- KEYWORDS -->
+    <meta name="keywords" content="nail salon, luxury nail salon, manicures, pedicures, gel nails, nail art, acrylic nails, nail treatments">
+
+    <!-- SOCIAL MEDIA SHARING -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="The Nail Atelier | Luxury Nail Studio">
+    <meta property="og:description" content="Beautiful nails, thoughtful care and a little luxury. Discover your next favourite manicure at The Nail Atelier.">
+    <meta property="og:image" content="images/hero.jpg">
+
+    <!-- WEBSITE APPEARANCE -->
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+</head>
+no 
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="header">
+    <a href="#home" class="logo">The Nail <span>Atelier.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Our Work</a>
+        <a href="#contact">Contact</a>
+
+        <a href="https://wa.me/27000000000?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
+           class="nav-book"
+           target="_blank"
+           rel="noopener noreferrer">
+            Book an Appointment
+        </a>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="eyebrow">YOUR BEAUTY, OUR ARTISTRY</p>
+
+        <h1>Beauty begins<br>at your <span>fingertips.</span></h1>
+
+        <p>
+            Where elegance meets artistry. Treat yourself to beautiful
+            nails, thoughtful care and a little luxury.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="btn primary-btn">Explore Services</a>
+            <a href="#gallery" class="btn outline-btn">View Our Work</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/hero.jpg" alt="Elegant manicure and nail art">
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about section-padding" id="about">
+
+    <div class="about-image">
+        <img src="images/about.jpg" alt="Beautiful nail salon experience">
+    </div>
+
+    <div class="about-content">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+
+        <h2>More than nails.<br><span>It's self-care.</span></h2>
+
+        <p>
+            Welcome to The Nail Atelier, your destination for beautiful
+            nails and a relaxing beauty experience.
+        </p>
+
+        <p>
+            We believe every detail matters. From timeless manicures
+            to beautifully finished pedicures, our goal is to help you
+            feel confident, polished and pampered.
+        </p>
+
+        <a href="#contact" class="text-link">Come visit us →</a>
+    </div>
+
+</section>
+
+
+<!-- =================================
+     INTERACTIVE NAIL COLOUR STUDIO
+================================= -->
+
+<section class="colour-studio section-padding" id="colourStudio">
+
+    <div class="studio-intro">
+        <p class="eyebrow">YOUR NAILS, YOUR SIGNATURE</p>
+
+        <h2>A colour for <span>every mood.</span></h2>
+
+        <p>
+            Explore your style. Choose your shade, find your shape
+            and create a look that's uniquely yours.
+        </p>
+    </div>
+
+    <div class="studio-container">
+
+        <!-- NAIL PREVIEW -->
+        <div class="studio-preview">
+
+            <div class="preview-heading">
+                <span>YOUR DESIGN</span>
+                <span class="live-indicator">● LIVE PREVIEW</span>
+            </div>
+
+            <div class="nail-display" id="nailDisplay">
+
+                <div class="nail-sample thumb">
+                    <div class="nail-polish"></div>
+                </div>
+
+                <div class="nail-sample index">
+                    <div class="nail-polish"></div>
+                </div>
+
+                <div class="nail-sample middle">
+                    <div class="nail-polish"></div>
+                </div>
+
+                <div class="nail-sample ring">
+                    <div class="nail-polish"></div>
+                </div>
+
+                <div class="nail-sample little">
+                    <div class="nail-polish"></div>
+                </div>
+
+            </div>
+
+            <p class="preview-caption">
+                YOUR NEXT FAVOURITE MANICURE
+            </p>
+
+        </div>
+
+
+        <!-- STUDIO CONTROLS -->
+        <div class="studio-controls">
+
+            <div class="control-group">
+
+                <p class="control-label">01 / CHOOSE YOUR SHADE</p>
+
+                <div class="colour-options">
+
+                    <button class="colour-swatch active"
+                        style="--swatch:#9C394C"
+                        data-colour="#9C394C"
+                        data-name="Classic Burgundy"
+                        aria-label="Classic Burgundy"
+                        title="Classic Burgundy"></button>
+
+                    <button class="colour-swatch"
+                        style="--swatch:#D98D9C"
+                        data-colour="#D98D9C"
+                        data-name="Rose Pink"
+                        aria-label="Rose Pink"
+                        title="Rose Pink"></button>
+
+                    <button class="colour-swatch"
+                        style="--swatch:#E9C9BD"
+                        data-colour="#E9C9BD"
+                        data-name="Soft Nude"
+                        aria-label="Soft Nude"
+                        title="Soft Nude"></button>
+
+                    <button class="colour-swatch"
+                        style="--swatch:#F5EDE4"
+                        data-colour="#F5EDE4"
+                        data-name="Milky White"
+                        aria-label="Milky White"
+                        title="Milky White"></button>
+
+                    <button class="colour-swatch"
+                        style="--swatch:#292528"
+                        data-colour="#292528"
+                        data-name="Midnight Black"
+                        aria-label="Midnight Black"
+                        title="Midnight Black"></button>
+
+                    <button class="colour-swatch"
+                        style="--swatch:#A66B43"
+                        data-colour="#A66B43"
+                        data-name="Caramel Brown"
+                        aria-label="Caramel Brown"
+                        title="Caramel Brown"></button>
+
+                    <button class="colour-swatch"
+                        style="--swatch:#B6A1C9"
+                        data-colour="#B6A1C9"
+                        data-name="Lavender Dream"
+                        aria-label="Lavender Dream"
+                        title="Lavender Dream"></button>
+
+                    <button class="colour-swatch"
+                        style="--swatch:#8C9A80"
+                        data-colour="#8C9A80"
+                        data-name="Sage Green"
+                        aria-label="Sage Green"
+                        title="Sage Green"></button>
+
+                </div>
+
+                <p class="selected-shade">
+                    Selected shade:
+                    <strong id="selectedColour">Classic Burgundy</strong>
+                </p>
+
+            </div>
+
+
+            <div class="control-group">
+
+                <p class="control-label">02 / CHOOSE YOUR SHAPE</p>
+
+                <div class="shape-options">
+
+                    <button class="shape-btn active" data-shape="almond">
+                        Almond
+                    </button>
+
+                    <button class="shape-btn" data-shape="square">
+                        Square
+                    </button>
+
+                    <button class="shape-btn" data-shape="coffin">
+                        Coffin
+                    </button>
+
+                    <button class="shape-btn" data-shape="oval">
+                        Oval
+                    </button>
+
+                </div>
+
+                <p class="selected-shade">
+                    Selected shape:
+                    <strong id="selectedShape">Almond</strong>
+                </p>
+
+            </div>
+
+
+            <!-- DESIGN SUMMARY -->
+            <div class="design-summary">
+
+                <p class="control-label">YOUR DESIGN SUMMARY</p>
+
+                <div class="summary-row">
+                    <span>Colour</span>
+                    <strong id="summaryColour">Classic Burgundy</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Nail shape</span>
+                    <strong id="summaryShape">Almond</strong>
+                </div>
+
+            </div>
+
+
+            <a href="https://wa.me/27000000000?text=Hello%2C%20I%20would%20like%20to%20book%20a%20nail%20design."
+               id="bookDesign"
+               class="btn primary-btn studio-book"
+               target="_blank"
+               rel="noopener noreferrer">
+                Book This Look →
+            </a>
+
+            <p class="studio-note">
+                Your design inspiration is ready. Contact us to
+                discuss your chosen look and appointment.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services section-padding" id="services">
+
+    <div class="section-heading">
+        <p class="eyebrow">OUR SERVICES</p>
+        <h2>A little luxury, <span>just for you.</span></h2>
+        <p>Discover your perfect treatment.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <!-- MANICURES -->
+        <div class="price-card">
+            <div class="service-icon">✧</div>
+
+            <h3>Manicures</h3>
+
+            <p class="service-description">
+                Beautifully groomed hands and flawless finishes.
+            </p>
+
+            <div class="price-item">
+                <span>Classic Manicure</span>
+                <strong>R120</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Gel Manicure</span>
+                <strong>R200</strong>
+            </div>
+
+            <div class="price-item">
+                <span>French Manicure</span>
+                <strong>R230</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Gel Polish Application</span>
+                <strong>R150</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Acrylic Full Set</span>
+                <strong>R300</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Acrylic Refill</span>
+                <strong>R220</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Nail Art (from)</span>
+                <strong>R30</strong>
+            </div>
+
+            <a href="https://wa.me/27000000000?text=Hello%2C%20I%20would%20like%20to%20book%20a%20manicure."
+               class="btn primary-btn price-button"
+               target="_blank"
+               rel="noopener noreferrer">
+                Book Manicure
+            </a>
+
+        </div>
+
+
+        <!-- PEDICURES -->
+        <div class="price-card featured-card">
+
+            <div class="service-icon">✧</div>
+
+            <h3>Pedicures</h3>
+
+            <p class="service-description">
+                Give your feet the care and attention they deserve.
+            </p>
+
+            <div class="price-item">
+                <span>Classic Pedicure</span>
+                <strong>R150</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Gel Pedicure</span>
+                <strong>R220</strong>
+            </div>
+
+            <div class="price-item">
+                <span>French Pedicure</span>
+                <strong>R250</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Luxury Spa Pedicure</span>
+                <strong>R280</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Foot Scrub & Treatment</span>
+                <strong>R100</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Gel Removal</span>
+                <strong>R60</strong>
+            </div>
+
+            <div class="price-item">
+                <span>Polish Change</span>
+                <strong>R80</strong>
+            </div>
+
+            <a href="https://wa.me/27000000000?text=Hello%2C%20I%20would%20like%20to%20book%20a%20pedicure."
+               class="btn primary-btn price-button"
+               target="_blank"
+               rel="noopener noreferrer">
+                Book Pedicure
+            </a>
+
+        </div>
+
+    </div>
+
+    <p class="price-note">
+        *Prices are illustrative demo prices and may vary depending on the treatment and nail design.
+    </p>
+
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery section-padding" id="gallery">
+
+    <div class="section-heading">
+        <p class="eyebrow">THE ART OF BEAUTY</p>
+        <h2>Our work, <span>your inspiration.</span></h2>
+        <p>A closer look at some of our favourite nail creations.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="images/nail1.jpg" alt="Elegant nude manicure">
+            <div class="gallery-overlay">
+                <span>Timeless Elegance</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/nail2.jpg" alt="French tip nail design">
+            <div class="gallery-overlay">
+                <span>French Perfection</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/nail3.jpg" alt="Creative nail art">
+            <div class="gallery-overlay">
+                <span>Creative Details</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/nail4.jpg" alt="Pink manicure">
+            <div class="gallery-overlay">
+                <span>Soft Glamour</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/nail5.jpg" alt="Luxury nail extensions">
+            <div class="gallery-overlay">
+                <span>Modern Beauty</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/nail6.jpg" alt="Beautiful pedicure">
+            <div class="gallery-overlay">
+                <span>Perfectly Polished</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BOOKING BANNER -->
+<section class="booking-banner">
+
+    <p class="eyebrow">YOUR NEXT SELF-CARE MOMENT</p>
+
+    <h2>Beautiful nails are<br>always a good idea.</h2>
+
+    <p>Make time for yourself. Your appointment awaits.</p>
+
+    <a href="https://wa.me/27000000000?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
+       class="btn light-btn"
+       target="_blank"
+       rel="noopener noreferrer">
+        Book Your Appointment
+    </a>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact section-padding" id="contact">
+
+    <div class="section-heading">
+        <p class="eyebrow">LET'S GET IN TOUCH</p>
+        <h2>We'd love to <span>see you.</span></h2>
+        <p>Ready for your next nail appointment?</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+
+            <div class="contact-detail">
+                <h3>Visit Us</h3>
+                <p>123 Beauty Street, Your City</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>Opening Hours</h3>
+                <p>Monday – Friday: 09:00 – 18:00</p>
+                <p>Saturday: 09:00 – 16:00</p>
+                <p>Sunday: Closed</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>Get in Touch</h3>
+                <p>hello@thenailatelier.co.za</p>
+                <p>+27 00 000 0000</p>
+            </div>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <h3>Ready to book?</h3>
+
+            <p>
+                Contact us directly to enquire about available
+                appointments and treatments.
+            </p>
+
+            <a href="https://wa.me/27000000000?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn primary-btn">
+                Book via WhatsApp
+            </a>
+
+            <p class="small-note">
+                Replace the demo WhatsApp number with the salon's number.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="logo footer-logo">
+        The Nail <span>Atelier.</span>
+    </a>
+
+    <p>Beauty in every detail. Confidence in every touch.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 The Nail Atelier. All rights reserved.
+    </p>
+
+    <p class="credit">Website designed by Web-Verse Studio.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
